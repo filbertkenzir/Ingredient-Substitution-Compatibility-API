@@ -27,7 +27,7 @@ REST API untuk mengelola bahan makanan, melihat rekomendasi bahan pengganti (*in
 1. Pastikan Node.js, npm, dan MongoDB sudah terpasang atau siapkan MongoDB Atlas.
 2. Clone repository:
    ```bash
-   git clone https://github.com/USERNAME/ingredient-substitution-api.git
+   git clone https://github.com/filbertkenzir/Ingredient-Substitution-Compatibility-API.git
    cd ingredient-substitution-api
    ```
 3. Install dependencies:
