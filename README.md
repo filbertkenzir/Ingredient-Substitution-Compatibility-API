@@ -117,7 +117,7 @@ Base URL: `http://localhost:3000/api/ingredients`
 - `500`: kesalahan server.
 
 ## Pengujian
-Import file `postman/collection.json` ke Postman. Jalankan request dan sesuaikan `baseUrl` serta `ingredientId` setelah membuat data pertama.
+Import file `postman/Ingredient Substitution & Compatibility API.postman_collection.json` ke Postman. Jalankan request dan sesuaikan `baseUrl` serta `ingredientId` setelah membuat data pertama.
 
 
 ## GitHub
