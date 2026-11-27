@@ -28,7 +28,7 @@ REST API untuk mengelola bahan makanan, melihat rekomendasi bahan pengganti (*in
 2. Clone repository:
    ```bash
    git clone https://github.com/filbertkenzir/Ingredient-Substitution-Compatibility-API.git
-   cd ingredient-substitution-api
+   cd Ingredient-Substitution-Compatibility-API
    ```
 3. Install dependencies:
    ```bash
