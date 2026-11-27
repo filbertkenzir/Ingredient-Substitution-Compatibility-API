@@ -119,5 +119,6 @@ Base URL: `http://localhost:3000/api/ingredients`
 ## Pengujian
 Import file `postman/collection.json` ke Postman. Jalankan request dan sesuaikan `baseUrl` serta `ingredientId` setelah membuat data pertama.
 
+
 ## GitHub
-Repository: [Tambahkan URL repository GitHub kamu]
+Repository: https://github.com/filbertkenzir/Ingredient-Substitution-Compatibility-API
