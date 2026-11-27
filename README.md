@@ -122,3 +122,6 @@ Import file `postman/Ingredient Substitution & Compatibility API.postman_collect
 
 ## GitHub
 Repository: https://github.com/filbertkenzir/Ingredient-Substitution-Compatibility-API
+
+## Video 
+Youtube: https://youtu.be/Zx8kNOAkCkg?si=gNXfLpSwMC8gRFq7
