@@ -1,0 +1,202 @@
+{
+	"info": {
+		"_postman_id": "ad47370e-f351-429e-8c29-a28ccdf88eeb",
+		"name": "Ingredient Substitution & Compatibility API",
+		"description": "Postman collection for testing all API features.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "33913491"
+	},
+	"item": [
+		{
+			"name": "Get all ingredients",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "{{baseUrl}}/api/ingredients"
+			},
+			"response": []
+		},
+		{
+			"name": "Search ingredients",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/ingredients?search=milk",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"ingredients"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "milk"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Filter by category",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/ingredients?category=Dairy",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"ingredients"
+					],
+					"query": [
+						{
+							"key": "category",
+							"value": "Dairy"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get ingredient by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "{{baseUrl}}/api/ingredients/{{ingredientId}}"
+			},
+			"response": []
+		},
+		{
+			"name": "Create ingredient",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Oat Milk\",\n  \"category\": \"Dairy Alternative\",\n  \"description\": \"Plant-based milk made from oats.\",\n  \"dietaryTags\": [\n    \"vegan\",\n    \"dairy-free\"\n  ],\n  \"allergens\": [],\n  \"flavorProfile\": [\n    \"mild\",\n    \"slightly-sweet\"\n  ],\n  \"texture\": \"liquid\",\n  \"substitutions\": [\n    {\n      \"ingredientName\": \"Soy Milk\",\n      \"ratio\": \"1:1\",\n      \"notes\": \"Useful in drinks and baking.\"\n    }\n  ],\n  \"compatibility\": [\n    {\n      \"ingredientName\": \"Coffee\",\n      \"score\": 90,\n      \"reason\": \"Mild flavor pairs well with coffee.\"\n    }\n  ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseUrl}}/api/ingredients"
+			},
+			"response": []
+		},
+		{
+			"name": "Update ingredient",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"description\": \"Updated plant-based milk description.\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseUrl}}/api/ingredients/{{ingredientId}}"
+			},
+			"response": []
+		},
+		{
+			"name": "Get substitutions",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "{{baseUrl}}/api/ingredients/{{ingredientId}}/substitutions"
+			},
+			"response": []
+		},
+		{
+			"name": "Check compatibility",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/ingredients/compatibility?ingredientA=Oat%20Milk&ingredientB=Coffee",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"ingredients",
+						"compatibility"
+					],
+					"query": [
+						{
+							"key": "ingredientA",
+							"value": "Oat%20Milk"
+						},
+						{
+							"key": "ingredientB",
+							"value": "Coffee"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete ingredient",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": "{{baseUrl}}/api/ingredients/{{ingredientId}}"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:3000"
+		},
+		{
+			"key": "ingredientId",
+			"value": "6b098f333034c3ebc3315d16"
+		}
+	]
+}
